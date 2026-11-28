@@ -1,0 +1,13 @@
+{
+  "title": "NewProject8",
+  "description": "testing  is an Android app.\n\nOne screen: Main.\n\nMade with Sketchware AI · Material 3 design · Android 5.0 to 17.",
+  "made_with": "Sketchware AI",
+  "creator_country": "IN",
+  "publish_number": 1,
+  "published_at": 1795835891520,
+  "version_name": "1.0",
+  "version_code": "1",
+  "action": "published",
+  "changelog": "## testing  v1.0 (1): first release\n\n- **1 screen**: MainActivity.java\n- 0 widgets, 0 logic blocks\n- Libraries: AppCompat \u0026 Material, arrow-continuations-jvm 1.2.4, ESCPOS-ThermalPrinter-Android 3.4.0, core 3.5.4, arrow-annotations-jvm 2.3.0.1, arrow-atomic-jvm 2.3.0.1, arrow-exception-utils-jvm 2.3.0.1, arrow-core-jvm 2.3.0.1, animal-sniffer-annotations 1.28, kotlinx-coroutines-core-jvm 1.11.0 and 42 more\n- Android 5.0 (API 21) to 17 (API 37)\n- Material 3 design",
+  "stats_discussion": 1
+}
